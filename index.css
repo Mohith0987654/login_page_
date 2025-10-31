@@ -1,0 +1,77 @@
+html,body{
+    margin: 0;
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10pt;
+}
+:focus{
+    outline: none;
+}
+section{
+    height: 100%;
+    overflow: auto;
+    background: linear-gradient(135deg, #640000, #ec4242);
+    color: bisque;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.leftPanel{
+    width: 400px;
+}
+.rightPanel{
+    background-color: bisque;
+    color: black;
+    width: 350px;
+    height: 350px;
+    border-radius: 10px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.leftPanel h1{
+    font-size: 40pt;
+}
+.leftPanel p{
+    font-size: 20pt;
+}
+.rightPanel .caption{
+    margin-top: 10px;
+}
+.rightPanel input{
+    height: 35px;
+    border: 1px solid grey;
+    border-radius: 4px;
+    margin-top: 4px;
+}
+.rightPanel .fpassword{
+    margin-top;
+    text-align: right;
+}
+.rightPanel .fpassword span{
+    color: blue;
+}
+.rightPanel .fpassword span:hover{
+    color: blue;
+}
+.rightPanel button{
+    height: 40px;
+    border: none;
+    border-radius: 4px;
+    background: blue;
+    cursor: pointer;
+    margin-top: 10px;
+}
+.rightPanel button:hover{
+    background:blue;
+}
+.rightPanel .Signup{
+    margin-top: 20px;
+}
+.rightPanel .Signup span{
+    color:blue;
+    cursor: pointer;
+}
+.rightPanel .Signup span:hover{
+    color:blue;
+}
